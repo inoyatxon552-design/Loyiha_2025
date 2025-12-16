@@ -1,0 +1,731 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=utf-8">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+.MsoChpDefault
+	{font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:107%;}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:56.7pt 42.5pt 56.7pt 85.05pt;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal>&lt;!DOCTYPE html&gt;</p>
+
+<p class=MsoNormal>&lt;html lang=&quot;uz&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;head&gt;</p>
+
+<p class=MsoNormal>&lt;meta charset=&quot;UTF-8&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;title&gt;Kutubxona tizimi&lt;/title&gt;</p>
+
+<p class=MsoNormal>&lt;style&gt;</p>
+
+<p class=MsoNormal>body{</p>
+
+<p class=MsoNormal>  margin:0;font-family:Segoe UI,Arial;</p>
+
+<p class=MsoNormal> 
+background:url(&quot;https://images.unsplash.com/photo-1524995997946-a1c2e315a42f&quot;)
+center/cover fixed;</p>
+
+<p class=MsoNormal>  min-height:100vh;</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>.hidden{display:none}</p>
+
+<p class=MsoNormal>.overlay{background:rgba(0,0,0,.55);min-height:100vh;padding:30px}</p>
+
+<p class=MsoNormal>.panel{</p>
+
+<p class=MsoNormal>  max-width:1100px;margin:auto;background:#fff;</p>
+
+<p class=MsoNormal>  border-radius:14px;box-shadow:0 15px 40px rgba(0,0,0,.4);</p>
+
+<p class=MsoNormal>  <span lang=RU>padding:25px</span></p>
+
+<p class=MsoNormal><span lang=RU>}</span></p>
+
+<p class=MsoNormal><span lang=RU>h2,h3{color:#2563eb}</span></p>
+
+<p class=MsoNormal><span lang=RU>.row{display:flex;gap:15px;flex-wrap:wrap}</span></p>
+
+<p class=MsoNormal><span lang=RU>.col{flex:1;min-width:260px}</span></p>
+
+<p class=MsoNormal><span lang=RU>input,select,button{</span></p>
+
+<p class=MsoNormal><span lang=RU>  width:100%;padding:8px;margin:6px 0;</span></p>
+
+<p class=MsoNormal><span lang=RU>  border-radius:8px;border:1px solid #bbb;</span></p>
+
+<p class=MsoNormal><span lang=RU>  font-weight:500;</span></p>
+
+<p class=MsoNormal><span lang=RU>}</span></p>
+
+<p class=MsoNormal><span lang=RU>/* 3D TUGMA */</span></p>
+
+<p class=MsoNormal><span lang=RU>button{</span></p>
+
+<p class=MsoNormal><span lang=RU>  border:none;</span></p>
+
+<p class=MsoNormal><span lang=RU>  cursor:pointer;</span></p>
+
+<p class=MsoNormal><span lang=RU>  padding:10px;</span></p>
+
+<p class=MsoNormal><span lang=RU>  font-weight:bold;</span></p>
+
+<p class=MsoNormal><span lang=RU>  border-radius:8px;</span></p>
+
+<p class=MsoNormal><span lang=RU>  margin:6px 0;</span></p>
+
+<p class=MsoNormal><span lang=RU>  box-shadow:0 5px rgba(0,0,0,0.2);</span></p>
+
+<p class=MsoNormal><span lang=RU>  transition:all 0.2s ease;</span></p>
+
+<p class=MsoNormal><span lang=RU>}</span></p>
+
+<p class=MsoNormal><span lang=RU>#loginBtn{background:linear-gradient(145deg,#1e40af,#3b82f6);box-shadow:0
+5px #1e3a8a;color:#fff}</span></p>
+
+<p class=MsoNormal><span lang=RU>#logoutBtn{background:linear-gradient(145deg,#dc2626,#f87171);box-shadow:0
+5px #b91c1c;color:#fff}</span></p>
+
+<p class=MsoNormal><span lang=RU>#addBtn{background:linear-gradient(145deg,#16a34a,#4ade80);box-shadow:0
+5px #15803d;color:#fff}</span></p>
+
+<p class=MsoNormal><span lang=RU>#downloadExcel{background:linear-gradient(145deg,#f59e0b,#fcd34d);box-shadow:0
+5px #b45309;color:#fff}</span></p>
+
+<p class=MsoNormal><span lang=RU>#addNewBookBtn{background:linear-gradient(145deg,#0ea5e9,#60a5fa);box-shadow:0
+5px #0284c7;color:#fff}</span></p>
+
+<p class=MsoNormal><span lang=RU>#addStudentBtn{background:linear-gradient(145deg,#db2777,#f472b6);box-shadow:0
+5px #be185d;color:#fff}</span></p>
+
+<p class=MsoNormal><span lang=RU>table button{color:#000;} /* STATUS MATNI QORA
+*/</span></p>
+
+<p class=MsoNormal><span lang=RU>button:hover{opacity:0.9}</span></p>
+
+<p class=MsoNormal><span lang=RU>button:active{</span></p>
+
+<p class=MsoNormal><span lang=RU>  transform:translateY(3px);</span></p>
+
+<p class=MsoNormal><span lang=RU>  box-shadow:0 2px rgba(0,0,0,0.2);</span></p>
+
+<p class=MsoNormal><span lang=RU>}</span></p>
+
+<p class=MsoNormal><span lang=RU>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=RU>/* 3D SELECT */</span></p>
+
+<p class=MsoNormal><span lang=RU>select{</span></p>
+
+<p class=MsoNormal><span lang=RU> 
+background:linear-gradient(145deg,#60a5fa,#1e40af);</span></p>
+
+<p class=MsoNormal><span lang=RU>  color:#fff;</span></p>
+
+<p class=MsoNormal><span lang=RU>  padding:10px;</span></p>
+
+<p class=MsoNormal><span lang=RU>  border-radius:8px;</span></p>
+
+<p class=MsoNormal><span lang=RU>  border:none;</span></p>
+
+<p class=MsoNormal><span lang=RU>  box-shadow:0 5px rgba(0,0,0,0.2);</span></p>
+
+<p class=MsoNormal><span lang=RU>  cursor:pointer;</span></p>
+
+<p class=MsoNormal><span lang=RU>  transition:all 0.2s ease;</span></p>
+
+<p class=MsoNormal><span lang=RU>  appearance:none;</span></p>
+
+<p class=MsoNormal><span lang=RU>}</span></p>
+
+<p class=MsoNormal><span lang=RU>select:active{</span></p>
+
+<p class=MsoNormal><span lang=RU>  transform:translateY(2px);</span></p>
+
+<p class=MsoNormal><span lang=RU>  box-shadow:0 2px rgba(0,0,0,0.2);</span></p>
+
+<p class=MsoNormal><span lang=RU>}</span></p>
+
+<p class=MsoNormal><span lang=RU>select option{</span></p>
+
+<p class=MsoNormal><span lang=RU>  color:#000;</span></p>
+
+<p class=MsoNormal><span lang=RU>  background:#fff;</span></p>
+
+<p class=MsoNormal><span lang=RU>}</span></p>
+
+<p class=MsoNormal><span lang=RU>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=RU>/* O‘QUVCHI + KITOB CARD */</span></p>
+
+<p class=MsoNormal><span lang=RU>.student{</span></p>
+
+<p class=MsoNormal><span lang=RU>  padding:6px;border:1px solid #ccc;border-radius:6px;</span></p>
+
+<p class=MsoNormal><span lang=RU>  margin:4px 0;cursor:pointer</span></p>
+
+<p class=MsoNormal><span lang=RU>}</span></p>
+
+<p class=MsoNormal><span lang=RU>.student:hover{background:#eef2ff}</span></p>
+
+<p class=MsoNormal><span lang=RU>.book-card{</span></p>
+
+<p class=MsoNormal><span lang=RU>  display:flex;align-items:center;gap:10px;</span></p>
+
+<p class=MsoNormal><span lang=RU>  border:1px solid #ccc;border-radius:8px;</span></p>
+
+<p class=MsoNormal><span lang=RU>  padding:6px;margin:6px 0;cursor:pointer</span></p>
+
+<p class=MsoNormal><span lang=RU>}</span></p>
+
+<p class=MsoNormal><span lang=RU>.book-card img{width:50px;height:70px;object-fit:cover;border-radius:4px}</span></p>
+
+<p class=MsoNormal><span lang=RU>.book-card.active{border:2px solid
+#2563eb;background:#eef2ff}</span></p>
+
+<p class=MsoNormal><span lang=RU>table{width:100%;border-collapse:collapse;margin-top:15px}</span></p>
+
+<p class=MsoNormal><span lang=RU>th,td{border:1px solid
+#ccc;padding:6px;text-align:center}</span></p>
+
+<p class=MsoNormal><span lang=RU>th{background:#2563eb;color:#fff}</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;/style&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;/head&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;body&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;div class=&quot;overlay&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;!-- LOGIN --&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;div class=&quot;panel&quot;
+id=&quot;loginBox&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;h2&gt;Kutubxona — Kirish&lt;/h2&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;input id=&quot;loginInput&quot;
+placeholder=&quot;Login&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;input id=&quot;passInput&quot;
+type=&quot;password&quot; placeholder=&quot;Parol&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;button id=&quot;loginBtn&quot;&gt;Kirish&lt;/button&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;p&gt;&lt;b&gt;Login:&lt;/b&gt; librarian |
+&lt;b&gt;Parol:&lt;/b&gt; lib123&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;!-- APP --&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;div class=&quot;panel hidden&quot;
+id=&quot;appBox&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;h2&gt;Kutubxona boshqaruvi&lt;/h2&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;b&gt;Foydalanuvchi: &lt;span
+id=&quot;who&quot;&gt;&lt;/span&gt;&lt;/b&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;button id=&quot;logoutBtn&quot;
+style=&quot;float:right;width:auto&quot;&gt;Chiqish&lt;/button&gt;</span></p>
+
+<p class=MsoNormal>&lt;hr&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;div class=&quot;row&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;div class=&quot;col&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;label&gt;Sinf&lt;/label&gt;</p>
+
+<p class=MsoNormal>&lt;select id=&quot;classSelect&quot;&gt;&lt;/select&gt;</p>
+
+<p class=MsoNormal>&lt;label&gt;O‘quvchilar&lt;/label&gt;</p>
+
+<p class=MsoNormal>&lt;div id=&quot;studentsList&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;div class=&quot;col&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;label&gt;Adabiyot turi&lt;/label&gt;</p>
+
+<p class=MsoNormal>&lt;select id=&quot;categorySelect&quot;&gt;&lt;/select&gt;</p>
+
+<p class=MsoNormal>&lt;label&gt;Kitoblar&lt;/label&gt;</p>
+
+<p class=MsoNormal>&lt;div id=&quot;bookList&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal><span lang=RU>&lt;div class=&quot;col&quot;&gt;</span></p>
+
+<p class=MsoNormal>&lt;label&gt;Tanlangan o‘quvchi&lt;/label&gt;</p>
+
+<p class=MsoNormal>&lt;input id=&quot;selectedStudent&quot; readonly&gt;</p>
+
+<p class=MsoNormal>&lt;label&gt;Olish sanasi&lt;/label&gt;</p>
+
+<p class=MsoNormal>&lt;input type=&quot;date&quot;
+id=&quot;borrowDate&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;label&gt;Qaytarish sanasi&lt;/label&gt;</p>
+
+<p class=MsoNormal>&lt;input type=&quot;date&quot;
+id=&quot;returnDate&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;button id=&quot;addBtn&quot;&gt;Ro‘yxatga
+qo‘shish&lt;/button&gt;</p>
+
+<p class=MsoNormal>&lt;button id=&quot;downloadExcel&quot;&gt;Excel yuklab
+olish&lt;/button&gt;</p>
+
+<p class=MsoNormal>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;hr&gt;</p>
+
+<p class=MsoNormal>&lt;h3&gt;Yangi kitob qo‘shish&lt;/h3&gt;</p>
+
+<p class=MsoNormal>&lt;div class=&quot;row&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;div class=&quot;col&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;input id=&quot;newCategory&quot; placeholder=&quot;Kitob
+turi (Badiiy, Jahon)&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;input id=&quot;newBookName&quot; placeholder=&quot;Kitob
+nomi&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;input type=&quot;file&quot; id=&quot;newBookImg&quot;
+accept=&quot;image/*&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;button id=&quot;addNewBookBtn&quot;&gt;Kitob
+qo‘shish&lt;/button&gt;</p>
+
+<p class=MsoNormal>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;hr&gt;</p>
+
+<p class=MsoNormal>&lt;h3&gt;Yangi o‘quvchi qo‘shish&lt;/h3&gt;</p>
+
+<p class=MsoNormal>&lt;div class=&quot;row&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;div class=&quot;col&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;select id=&quot;newStudentClass&quot;&gt;&lt;/select&gt;</p>
+
+<p class=MsoNormal>&lt;input id=&quot;newStudentName&quot;
+placeholder=&quot;Ism Familiya&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;button id=&quot;addStudentBtn&quot;&gt;O‘quvchi
+qo‘shish&lt;/button&gt;</p>
+
+<p class=MsoNormal>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;table&gt;</p>
+
+<p class=MsoNormal>&lt;thead&gt;</p>
+
+<p class=MsoNormal>&lt;tr&gt;</p>
+
+<p class=MsoNormal>&lt;th&gt;O‘quvchi&lt;/th&gt;&lt;th&gt;Sinf&lt;/th&gt;&lt;th&gt;Kitob&lt;/th&gt;</p>
+
+<p class=MsoNormal>&lt;th&gt;Tur&lt;/th&gt;&lt;th&gt;Olish&lt;/th&gt;&lt;th&gt;Qaytarish&lt;/th&gt;&lt;th&gt;Holat&lt;/th&gt;</p>
+
+<p class=MsoNormal>&lt;/tr&gt;</p>
+
+<p class=MsoNormal>&lt;/thead&gt;</p>
+
+<p class=MsoNormal>&lt;tbody id=&quot;tableBody&quot;&gt;&lt;/tbody&gt;</p>
+
+<p class=MsoNormal>&lt;/table&gt;</p>
+
+<p class=MsoNormal>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;script&gt;</p>
+
+<p class=MsoNormal>// LOGIN</p>
+
+<p class=MsoNormal>const
+ADMINS=[{login:&quot;librarian&quot;,pass:&quot;lib123&quot;}];</p>
+
+<p class=MsoNormal>loginBtn.onclick=()=&gt;{</p>
+
+<p class=MsoNormal> if(ADMINS.some(a=&gt;a.login===loginInput.value &amp;&amp;
+a.pass===passInput.value)){</p>
+
+<p class=MsoNormal>  loginBox.classList.add(&quot;hidden&quot;);</p>
+
+<p class=MsoNormal>  appBox.classList.remove(&quot;hidden&quot;);</p>
+
+<p class=MsoNormal>  who.textContent=loginInput.value;</p>
+
+<p class=MsoNormal> } else alert(&quot;Login yoki parol xato!&quot;);</p>
+
+<p class=MsoNormal>};</p>
+
+<p class=MsoNormal>logoutBtn.onclick=()=&gt;location.reload();</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>// DATA</p>
+
+<p class=MsoNormal>const classes={</p>
+
+<p class=MsoNormal> &quot;5-A&quot;:[&quot;Ali Karimov&quot;,&quot;Zamira
+Rustamova&quot;],</p>
+
+<p class=MsoNormal> &quot;6-B&quot;:[&quot;Dilso‘z Ergashev&quot;,&quot;Javlon
+Ahmedov&quot;],</p>
+
+<p class=MsoNormal> &quot;7-C&quot;:[&quot;Madina Rasulova&quot;,&quot;Oybek
+Toshmatov&quot;]</p>
+
+<p class=MsoNormal>};</p>
+
+<p class=MsoNormal>const books={</p>
+
+<p class=MsoNormal> &quot;Badiiy&quot;:[</p>
+
+<p class=MsoNormal>  {n:&quot;Ikki eshik
+orasi&quot;,i:&quot;https://kitobxon.com/img_knigi/s7962.jpg&quot;},</p>
+
+<p class=MsoNormal>  {n:&quot;Dunyoning
+ishlari&quot;,i:&quot;https://images.uzum.uz/crvags4sslojjk5r333g/t_product_low.jpg&quot;}</p>
+
+<p class=MsoNormal> ],</p>
+
+<p class=MsoNormal> &quot;Jahon&quot;:[</p>
+
+<p class=MsoNormal> 
+{n:&quot;1984&quot;,i:&quot;https://covers.openlibrary.org/b/id/7222246-L.jpg&quot;}</p>
+
+<p class=MsoNormal> ]</p>
+
+<p class=MsoNormal>};</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>let selectedBook=null;</p>
+
+<p class=MsoNormal>let records=[];</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>// INIT</p>
+
+<p class=MsoNormal>function init(){</p>
+
+<p class=MsoNormal> classSelect.innerHTML=Object.keys(classes).map(c=&gt;`&lt;option&gt;${c}&lt;/option&gt;`).join(&quot;&quot;);</p>
+
+<p class=MsoNormal> categorySelect.innerHTML=Object.keys(books).map(c=&gt;`&lt;option&gt;${c}&lt;/option&gt;`).join(&quot;&quot;);</p>
+
+<p class=MsoNormal> newStudentClass.innerHTML=Object.keys(classes).map(c=&gt;`&lt;option&gt;${c}&lt;/option&gt;`).join(&quot;&quot;);</p>
+
+<p class=MsoNormal> classSelect.value=Object.keys(classes)[0];</p>
+
+<p class=MsoNormal> categorySelect.value=&quot;Badiiy&quot;;</p>
+
+<p class=MsoNormal> renderStudents();</p>
+
+<p class=MsoNormal> renderBooks();</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>init();</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>// STUDENTS</p>
+
+<p class=MsoNormal>function renderStudents(){</p>
+
+<p class=MsoNormal> studentsList.innerHTML=classes[classSelect.value]</p>
+
+<p class=MsoNormal>  .map(s=&gt;`&lt;div
+class=&quot;student&quot;&gt;${s}&lt;/div&gt;`).join(&quot;&quot;);</p>
+
+<p class=MsoNormal> document.querySelectorAll(&quot;.student&quot;).forEach(d=&gt;{</p>
+
+<p class=MsoNormal>  d.onclick=()=&gt;selectedStudent.value=d.textContent;</p>
+
+<p class=MsoNormal> });</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>classSelect.onchange=renderStudents;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>// BOOKS</p>
+
+<p class=MsoNormal>function renderBooks(){</p>
+
+<p class=MsoNormal> const cat=categorySelect.value;</p>
+
+<p class=MsoNormal> bookList.innerHTML=books[cat].map((b,i)=&gt;`</p>
+
+<p class=MsoNormal> &lt;div class=&quot;book-card&quot;
+data-i=&quot;${i}&quot;&gt;</p>
+
+<p class=MsoNormal>  &lt;img src=&quot;${b.i}&quot;&gt;&lt;b&gt;${b.n}&lt;/b&gt;</p>
+
+<p class=MsoNormal> &lt;/div&gt;`).join(&quot;&quot;);</p>
+
+<p class=MsoNormal> document.querySelectorAll(&quot;.book-card&quot;).forEach(c=&gt;{</p>
+
+<p class=MsoNormal>  c.onclick=()=&gt;{</p>
+
+<p class=MsoNormal>  
+document.querySelectorAll(&quot;.book-card&quot;).forEach(x=&gt;x.classList.remove(&quot;active&quot;));</p>
+
+<p class=MsoNormal>   c.classList.add(&quot;active&quot;);</p>
+
+<p class=MsoNormal>   selectedBook=books[cat][c.dataset.i];</p>
+
+<p class=MsoNormal>  };</p>
+
+<p class=MsoNormal> });</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>categorySelect.onchange=renderBooks;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>// ADD RECORD</p>
+
+<p class=MsoNormal>addBtn.onclick=()=&gt;{</p>
+
+<p class=MsoNormal> if(!selectedStudent.value || !selectedBook)</p>
+
+<p class=MsoNormal>  return alert(&quot;O‘quvchi va kitobni tanlang!&quot;);</p>
+
+<p class=MsoNormal> records.push({</p>
+
+<p class=MsoNormal>  s:selectedStudent.value,</p>
+
+<p class=MsoNormal>  c:classSelect.value,</p>
+
+<p class=MsoNormal>  b:selectedBook.n,</p>
+
+<p class=MsoNormal>  t:categorySelect.value,</p>
+
+<p class=MsoNormal>  d1:borrowDate.value,</p>
+
+<p class=MsoNormal>  d2:returnDate.value,</p>
+
+<p class=MsoNormal>  returned:false</p>
+
+<p class=MsoNormal> });</p>
+
+<p class=MsoNormal> render();</p>
+
+<p class=MsoNormal>};</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>// RENDER TABLE</p>
+
+<p class=MsoNormal>function render(){</p>
+
+<p class=MsoNormal> tableBody.innerHTML=&quot;&quot;;</p>
+
+<p class=MsoNormal> records.forEach((r,i)=&gt;{</p>
+
+<p class=MsoNormal>  tableBody.innerHTML+=`</p>
+
+<p class=MsoNormal>  &lt;tr&gt;</p>
+
+<p class=MsoNormal>  
+&lt;td&gt;${r.s}&lt;/td&gt;&lt;td&gt;${r.c}&lt;/td&gt;&lt;td&gt;${r.b}&lt;/td&gt;</p>
+
+<p class=MsoNormal>  
+&lt;td&gt;${r.t}&lt;/td&gt;&lt;td&gt;${r.d1}&lt;/td&gt;&lt;td&gt;${r.d2}&lt;/td&gt;</p>
+
+<p class=MsoNormal>   &lt;td&gt;&lt;button
+onclick=&quot;toggleReturn(${i})&quot;&gt;${r.returned?&quot;Qaytardi&quot;:&quot;Qaytarmadi&quot;}&lt;/button&gt;&lt;/td&gt;</p>
+
+<p class=MsoNormal>  &lt;/tr&gt;`;</p>
+
+<p class=MsoNormal> });</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>// STATUS</p>
+
+<p class=MsoNormal>function toggleReturn(i){</p>
+
+<p class=MsoNormal> records[i].returned=!records[i].returned;</p>
+
+<p class=MsoNormal> render();</p>
+
+<p class=MsoNormal>}</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>// EXCEL</p>
+
+<p class=MsoNormal>downloadExcel.onclick=()=&gt;{</p>
+
+<p class=MsoNormal> let html=&quot;&lt;table
+border=1&gt;&lt;tr&gt;&lt;th&gt;O‘quvchi&lt;/th&gt;&lt;th&gt;Sinf&lt;/th&gt;&lt;th&gt;Kitob&lt;/th&gt;&lt;th&gt;Tur&lt;/th&gt;&lt;th&gt;Olish&lt;/th&gt;&lt;th&gt;Qaytarish&lt;/th&gt;&lt;th&gt;Holat&lt;/th&gt;&lt;/tr&gt;&quot;;</p>
+
+<p class=MsoNormal> records.forEach(r=&gt;{</p>
+
+<p class=MsoNormal> 
+html+=`&lt;tr&gt;&lt;td&gt;${r.s}&lt;/td&gt;&lt;td&gt;${r.c}&lt;/td&gt;&lt;td&gt;${r.b}&lt;/td&gt;&lt;td&gt;${r.t}&lt;/td&gt;&lt;td&gt;${r.d1}&lt;/td&gt;&lt;td&gt;${r.d2}&lt;/td&gt;&lt;td&gt;${r.returned?&quot;Qaytardi&quot;:&quot;Qaytarmadi&quot;}&lt;/td&gt;&lt;/tr&gt;`;</p>
+
+<p class=MsoNormal> });</p>
+
+<p class=MsoNormal> html+=&quot;&lt;/table&gt;&quot;;</p>
+
+<p class=MsoNormal> let a=document.createElement(&quot;a&quot;);</p>
+
+<p class=MsoNormal> a.href=URL.createObjectURL(new
+Blob([html],{type:&quot;application/vnd.ms-excel&quot;}));</p>
+
+<p class=MsoNormal> a.download=&quot;kutubxona.xls&quot;;</p>
+
+<p class=MsoNormal> a.click();</p>
+
+<p class=MsoNormal>};</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>// YANGI KITOB</p>
+
+<p class=MsoNormal>addNewBookBtn.onclick=()=&gt;{</p>
+
+<p class=MsoNormal> const cat=newCategory.value.trim();</p>
+
+<p class=MsoNormal> const name=newBookName.value.trim();</p>
+
+<p class=MsoNormal> const file=newBookImg.files[0];</p>
+
+<p class=MsoNormal> if(!cat || !name || !file) return
+alert(&quot;To‘ldiring!&quot;);</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal> const reader=new FileReader();</p>
+
+<p class=MsoNormal> reader.onload=e=&gt;{</p>
+
+<p class=MsoNormal>  if(!books[cat]) books[cat]=[];</p>
+
+<p class=MsoNormal>  books[cat].push({n:name,i:e.target.result});</p>
+
+<p class=MsoNormal>  newCategory.value=&quot;&quot;;
+newBookName.value=&quot;&quot;; newBookImg.value=&quot;&quot;;</p>
+
+<p class=MsoNormal>  init();</p>
+
+<p class=MsoNormal>  categorySelect.value=cat;</p>
+
+<p class=MsoNormal>  renderBooks();</p>
+
+<p class=MsoNormal> };</p>
+
+<p class=MsoNormal> reader.readAsDataURL(file);</p>
+
+<p class=MsoNormal>};</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>// YANGI O‘QUVCHI</p>
+
+<p class=MsoNormal>addStudentBtn.onclick=()=&gt;{</p>
+
+<p class=MsoNormal> const cls=newStudentClass.value;</p>
+
+<p class=MsoNormal> const name=newStudentName.value.trim();</p>
+
+<p class=MsoNormal> if(!name) return alert(&quot;Ism kiriting!&quot;);</p>
+
+<p class=MsoNormal> classes[cls].push(name);</p>
+
+<p class=MsoNormal> alert(&quot;O‘quvchi qo‘shildi!&quot;);</p>
+
+<p class=MsoNormal> newStudentName.value=&quot;&quot;;</p>
+
+<p class=MsoNormal> if(classSelect.value===cls) renderStudents();</p>
+
+<p class=MsoNormal><span lang=RU>};</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;/script&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;/body&gt;</span></p>
+
+<p class=MsoNormal><span lang=RU>&lt;/html&gt;</span></p>
+
+</div>
+
+</body>
+
+</html>
